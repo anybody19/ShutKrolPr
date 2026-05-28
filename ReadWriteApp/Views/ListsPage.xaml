@@ -1,0 +1,90 @@
+﻿<Page x:Class="ReadWriteApp.Views.ListsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="#FFF8F2">
+
+    <Grid Margin="30">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal">
+
+            <Button Content="В планах"
+                    Width="150"
+                    Height="45"
+                    Margin="0 0 15 0"
+                    Background="#D9A299"
+                    Foreground="White"
+                    BorderThickness="0"/>
+
+            <Button Content="Читаю"
+                    Width="150"
+                    Height="45"
+                    Margin="0 0 15 0"
+                    Background="#EAD7D1"
+                    Foreground="#5C4B51"
+                    BorderThickness="0"/>
+
+            <Button Content="Прочитано"
+                    Width="150"
+                    Height="45"
+                    Margin="0 0 15 0"
+                    Background="#EAD7D1"
+                    Foreground="#5C4B51"
+                    BorderThickness="0"/>
+
+            <Button Content="Заброшено"
+                    Width="150"
+                    Height="45"
+                    Background="#EAD7D1"
+                    Foreground="#5C4B51"
+                    BorderThickness="0"/>
+
+        </StackPanel>
+
+        <WrapPanel Grid.Row="1"
+                   Margin="0 30 0 0">
+
+            <Border Width="240"
+                    Height="340"
+                    Background="White"
+                    CornerRadius="20"
+                    Margin="10"
+                    Padding="15">
+
+                <StackPanel>
+
+                    <Rectangle Height="180"
+                               RadiusX="15"
+                               RadiusY="15"
+                               Fill="#EAD7D1"/>
+
+                    <TextBlock Text="Город теней"
+                               FontSize="22"
+                               FontWeight="Bold"
+                               Foreground="#5C4B51"
+                               Margin="0 15 0 0"/>
+
+                    <TextBlock Text="Автор: Алекс"
+                               Foreground="#8C7A80"
+                               Margin="0 5"/>
+
+                    <Button Content="Переместить"
+                            Height="40"
+                            Margin="0 20 0 0"
+                            Background="#D9A299"
+                            Foreground="White"
+                            BorderThickness="0"/>
+
+                </StackPanel>
+
+            </Border>
+
+        </WrapPanel>
+
+    </Grid>
+
+</Page>
